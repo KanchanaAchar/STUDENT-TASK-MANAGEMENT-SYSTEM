@@ -13,7 +13,7 @@ header {
     padding: 28px 16px;
     text-align: center;
     color: white;
-    background: #3730a3;
+    background: #308ca3;
 }
 
 header h1 {
@@ -28,13 +28,13 @@ header p {
     width: min(760px, 92%);
     margin: 28px auto;
     padding: 24px;
-    background: white;
+    background: rgb(245, 238, 238);
     border-radius: 14px;
     box-shadow: 0 5px 18px rgba(31, 41, 55, 0.08);
 }
 
 h2 {
-    color: #3730a3;
+    color: #3e26c5;
 }
 
 #taskForm {
@@ -55,13 +55,13 @@ button {
     padding: 10px 14px;
     border: 0;
     border-radius: 8px;
-    background: #4f46e5;
+    background: #662ad6;
     color: white;
     cursor: pointer;
 }
 
 button:hover {
-    background: #3730a3;
+    background: #6928d1;
 }
 
 .summary {
