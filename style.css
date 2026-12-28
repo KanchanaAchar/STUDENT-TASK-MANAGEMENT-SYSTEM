@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef2ff;
+    color: #1f2937;
+}
+
+header {
+    padding: 28px 16px;
+    text-align: center;
+    color: white;
+    background: #3730a3;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+header p {
+    margin: 0;
+}
+
+.container {
+    width: min(760px, 92%);
+    margin: 28px auto;
+    padding: 24px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(31, 41, 55, 0.08);
+}
+
+h2 {
+    color: #3730a3;
+}
+
+#taskForm {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #c7d2fe;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 14px;
+    border: 0;
+    border-radius: 8px;
+    background: #4f46e5;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3730a3;
+}
+
+.summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.summary p {
+    margin: 0;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: #e0e7ff;
+}
+
+.task-list {
+    padding: 0;
+}
+
+.task-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 10px 0;
+    padding: 12px;
+    list-style: none;
+    background: #f1f5f9;
+    border-radius: 8px;
+}
+
+.task-name {
+    overflow-wrap: anywhere;
+}
+
+.task-list li.completed .task-name {
+    color: #15803d;
+    text-decoration: line-through;
+}
+
+.task-actions {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.delete-button {
+    background: #dc2626;
+}
+
+.delete-button:hover {
+    background: #991b1b;
+}
+
+#emptyMessage {
+    color: #64748b;
+}
+
+.team-link a {
+    color: #4338ca;
+}
+
+footer {
+    padding: 16px;
+    text-align: center;
+    color: #64748b;
+}
+
+@media (max-width: 520px) {
+    #taskForm {
+        flex-direction: column;
+    }
+
+    .task-list li {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
